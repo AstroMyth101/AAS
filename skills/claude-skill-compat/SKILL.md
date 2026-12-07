@@ -14,6 +14,7 @@ Read the skill's manifest and referenced resources from its own directory. Ident
 | Agent delegation | Role selection, permitted context and independent execution. A required independent reviewer cannot be silently replaced with the original worker. |
 | Hooks or connectors | Trigger timing, configured server, data access, and permission boundaries |
 | Resources relative to the skill | Resolve from the skill directory, including when discovery uses a link or junction |
+| Workspace entry instructions | Verify discovery, precedence, nested scope, and imports in the actual host. A renamed file or pointer is not proof that its instructions are loaded. Preserve host-specific rules and use one shared rule source only where the adapter is verified. |
 
 The optional [manifest checker](scripts/check_skills.py) inventories a directory without running its skills. It requires Python 3.9+ and PyYAML. Run `python scripts/check_skills.py PATH_TO_SKILLS` from this skill's directory. It prints JSON with folder names, declared names, issues, and Claude-specific tool markers. It checks YAML structure, required fields and duplicate names. Tool markers are review hints. Exit code 1 means a structural issue was found.
 

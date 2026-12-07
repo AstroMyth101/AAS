@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workspace Context"
+  short_description: "Keep project context focused and resumable"
+  default_prompt: "Use $workspace-context to organize or resume this project using its current instructions and evidence."
