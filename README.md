@@ -1,6 +1,6 @@
-# Agent Skills
+# AAS — AstroMyth Agent Skills
 
-Reusable agent skills maintained by AstroMyth.
+AAS (AstroMyth Agent Skills) is a collection of reusable agent skills maintained by AstroMyth.
 
 | Skill | Purpose |
 | --- | --- |
