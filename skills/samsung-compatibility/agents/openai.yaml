@@ -1,0 +1,4 @@
+interface:
+  display_name: "Samsung Compatibility"
+  short_description: "Verify Galaxy and One UI app compatibility"
+  default_prompt: "Use $samsung-compatibility to investigate this app on the exact Galaxy and One UI configuration and report tested scope."

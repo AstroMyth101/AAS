@@ -1,0 +1,4 @@
+interface:
+  display_name: "Samsung UI/UX"
+  short_description: "Improve Galaxy usability across One UI contexts"
+  default_prompt: "Use $samsung-ui-ux to improve this Galaxy app experience for reachability, adaptive windows, accessibility, and supported input methods."

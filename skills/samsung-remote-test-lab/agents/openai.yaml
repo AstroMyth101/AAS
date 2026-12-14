@@ -1,0 +1,4 @@
+interface:
+  display_name: "Samsung Remote Test Lab"
+  short_description: "Run bounded tests on remote Samsung hardware"
+  default_prompt: "Use $samsung-remote-test-lab to prepare a permitted Galaxy test session with scoped evidence and verified cleanup."

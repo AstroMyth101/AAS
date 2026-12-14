@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android QA"
+  short_description: "Verify Android workflows with traceable evidence"
+  default_prompt: "Use $android-qa to test the installed Android workflows and report evidence, failures, and remaining acceptance gaps."

@@ -1,0 +1,2 @@
+criterion_id,requirement,expected_result,artifact_sha256,source_revision,variant,environment_id,environment_type,method,observed_result,status,evidence_url,blocker_or_limit,tested_at
+EXAMPLE-01,Replace with a scoped requirement,Replace with observable assertions,,,,synthetic-device,physical-device,,,NOT_RUN,,Replace this example row before reporting,

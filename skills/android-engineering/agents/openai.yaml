@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Engineering"
+  short_description: "Implement and verify reliable Android changes"
+  default_prompt: "Use $android-engineering to implement this Android change and verify lifecycle behavior, data integrity, and failure recovery."

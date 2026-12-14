@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Security"
+  short_description: "Audit Android security with verifiable evidence"
+  default_prompt: "Use $android-security to assess this Android app, test the relevant controls, and report evidence with explicit limitations."

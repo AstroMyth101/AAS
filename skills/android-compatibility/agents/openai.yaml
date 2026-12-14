@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Compatibility"
+  short_description: "Verify Android OS, ABI, and device compatibility"
+  default_prompt: "Use $android-compatibility to assess this Android app against its supported devices and report evidence and gaps."

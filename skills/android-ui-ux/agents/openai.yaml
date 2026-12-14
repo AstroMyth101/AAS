@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android UI/UX"
+  short_description: "Design accessible, adaptive Android task flows"
+  default_prompt: "Use $android-ui-ux to review and improve this Android task flow for accessibility, input, and adaptive layouts."
