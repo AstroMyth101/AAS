@@ -20,7 +20,7 @@ Use small task routes, explicit input locations and scopes, a single authoritati
 
 ## Deliberate differences
 
-- Preserve AES orchestration, independent reviewers, role/model allocation, and audit authority. Do not replace them with one agent changing roles.
+- Preserve the active AES protocol's orchestration, independent technical review, role/model allocation and assigned audit authority. AES-PROTOCOL-3 assigns adjudication and final audit to the existing Overseer; recorded legacy runs retain their original roles and audit authority.
 - Preserve complete applicable instructions and existing nested scope. Treat small context sizes and short navigation paths as heuristics, not hard ceilings.
 - Keep required checks and owner authorization distinct. Neither an unconditional human pause nor a simple `pass` file replaces the existing contract.
 - Do not mark a task complete just because an output exists. Use actual evidence and recheck material state on resumption.
